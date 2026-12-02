@@ -129,13 +129,13 @@
           }
         },
         {
-          "id": "com.hobaek.tycoon:hobaektycoon-client:1.2.1@jar",
+          "id": "com.hobaek.tycoon:hobaektycoon-client:1.2.2@jar",
           "name": "HobaekTycoon Client",
           "type": "FabricMod",
           "artifact": {
-            "size": 2072847,
-            "url": "https://raw.githubusercontent.com/Hoone02/hotycoon-launcher-files/main/servers/hobaektycoon-26.2/fabricmods/required/hobaektycoon-client-1.2.1.jar",
-            "MD5": "1713f077a6116aec8732fc4de2c09ef5"
+            "size": 2077809,
+            "url": "https://raw.githubusercontent.com/Hoone02/hotycoon-launcher-files/main/servers/hobaektycoon-26.2/fabricmods/required/hobaektycoon-client-1.2.2.jar",
+            "MD5": "ee408c4d85dbccda1685c0bad70ced06"
           }
         },
         {
